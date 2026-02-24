@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<title>Magazin Căpșuni în Ciocolată</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffeef0; /* roz pal */
+}
+
+/* Header cu imagine */
+header {
+    background-image: url('capsuni-header.jpg'); /* aici pui poza ta */
+    background-size: cover;
+    background-position: center;
+    color: brown;
+    text-align: center;
+    padding: 80px 20px;
+}
+header h1 { 
+    margin: 0; 
+    font-size: 3em; 
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+header p { 
+    margin-top: 5px; 
+    font-size: 1.2em; 
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5); 
+}
+
+/* Nav */
+nav {
+    background-color: #f8dada;
+    text-align: center;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    background-color: #c5896e;
+    color: white;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.3s;
+}
+nav button:hover { 
+    background-color: #a36b55; 
+    transform: scale(1.05);
+}
+
+/* Sections */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+    display: none; /* ascuns inițial */
+}
+.section h2 { font-size: 2em; color: #c5896e; margin-bottom: 40px; }
+.section p { font-size: 1.1em; max-width: 700px; margin: 10px auto; line-height: 1.6; }
+
+/* Produse */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.product {
+    background-color: #fff0f2;
+    border-radius: 15px;
+    width: 220px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.product img { width: 100%; border-radius: 15px; }
+.product h3 { color: #c5896e; margin: 15px 0 10px 0; }
+.product p { color: #555; font-weight: bold; }
+.product button { 
+    background-color: #c5896e; 
+    color: white; 
+    border: none; 
+    padding: 10px 15px; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+.product button:hover { background-color: #a36b55; }
+
+/* Footer */
+footer {
+    background-color: #c5896e;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Căpșuni în Ciocolată</h1>
+    <p>Delicii perfecte pentru orice moment!</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Acasă</button>
+    <button onclick="showSection('products')">Produse</button>
+    <button onclick="showSection('reviews')">Recenzii</button>
+    <button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<!-- Secțiunea Acasă -->
+<section id="home" class="section">
+    <h2>Despre Căpșunile în Ciocolată</h2>
+    <p>Căpșunile în ciocolată au fost inventate pentru a combina dulceața naturală a fructului cu savoarea ciocolatei fine. Aceste delicii au devenit populare pentru cadouri, petreceri sau momente de răsfăț personal. Fiecare cutie este făcută cu grijă și atenție la detalii.</p>
+</section>
+
+<!-- Secțiunea Produse -->
+<section id="products" class="section">
+    <h2>Produsele noastre</h2>
+    <div class="products">
+        <div class="product">
+            <img src="capsuni6.jpg" alt="Cutie 6 buc">
+            <h3>Cutie 6 buc</h3>
+            <p>350 lei</p>
+            <button onclick="addToCart('Cutie 6 buc')">Adaugă în coș</button>
+        </div>
+        <div class="product">
+            <img src="capsuni9.jpg" alt="Cutie 9 buc">
+            <h3>Cutie 9 buc</h3>
+            <p>500 lei</p>
+            <button onclick="addToCart('Cutie 9 buc')">Adaugă în coș</button>
+        </div>
+        <div class="product">
+            <img src="capsuni12.jpg" alt="Cutie 12 buc">
+            <h3>Cutie 12 buc</h3>
+            <p>700 lei</p>
+            <button onclick="addToCart('Cutie 12 buc')">Adaugă în coș</button>
+        </div>
+        <div class="product">
+            <img src="capsuni15.jpg" alt="Cutie 15 buc">
+            <h3>Cutie 15 buc</h3>
+            <p>900 lei</p>
+            <button onclick="addToCart('Cutie 15 buc')">Adaugă în coș</button>
+        </div>
+        <div class="product">
+            <img src="capsuni20.jpg" alt="Cutie 20 buc">
+            <h3>Cutie 20 buc</h3>
+            <p>1200 lei</p>
+            <button onclick="addToCart('Cutie 20 buc')">Adaugă în coș</button>
+        </div>
+        <div class="product">
+            <img src="capsuni25.jpg" alt="Cutie 25 buc">
+            <h3>Cutie 25 buc</h3>
+            <p>1500 lei</p>
+            <button onclick="addToCart('Cutie 25 buc')">Adaugă în coș</button>
+        </div>
+    </div>
+</section>
+
+<!-- Secțiunea Recenzii -->
+<section id="reviews" class="section">
+    <h2>Ce spun clienții noștri</h2>
+    <div class="products">
+        <div class="product">
+            <h3>Maria P.</h3>
+            <p>„Cele mai bune căpșuni în ciocolată pe care le-am mâncat vreodată!”</p>
+        </div>
+        <div class="product">
+            <h3>Andrei L.</h3>
+            <p>„Perfect pentru cadouri și surprize. Toți prietenii au fost încântați!”</p>
+        </div>
+        <div class="product">
+            <h3>Elena R.</h3>
+            <p>„Gust excelent și prezentare foarte frumoasă. Recomand!”</p>
+        </div>
+    </div>
+</section>
+
+<!-- Secțiunea Contact -->
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: contact@capsuni-ciocolata.ro</p>
+    <p>Telefon: 0777 123 456</p>
+    <p>Ne găsești și pe Instagram și Facebook!</p>
+</section>
+
+<footer>
+    &copy; 2026 Căpșuni în Ciocolată. Toate drepturile rezervate.
+</footer>
+
+<script>
+// JavaScript pentru schimbarea secțiunilor
+function showSection(id) {
+    const sections = document.querySelectorAll('.section');
+    sections.forEach(sec => sec.style.display = 'none'); // ascunde toate
+    document.getElementById(id).style.display = 'block'; // arată secțiunea selectată
+}
+
+// Afișează secțiunea Acasă la încărcare
+showSection('home');
+
+// Funcție pentru buton Adaugă în coș
+function addToCart(productName) {
+    alert(productName + " a fost adăugat în coș!");
+}
+</script>
+
+</body>
+</html>
